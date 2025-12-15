@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Requirements - Virtual Health Consultation App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">🏥 Virtual Health Consultation App</h1>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">🏠 Home</a></li>
+                    <li><a href="questionnaire.html" class="nav-link">📋 Questionnaire</a></li>
+                    <li><a href="use-cases.html" class="nav-link">💡 Use Cases</a></li>
+                    <li><a href="requirements.html" class="nav-link active">📝 Requirements</a></li>
+                    <li><a href="conflicts.html" class="nav-link">⚠️ Conflicts</a></li>
+                    <li><a href="change-management.html" class="nav-link">🔄 Change Management</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="page-header">
+                    <h2>📝 Requirements Management</h2>
+                    <p class="section-description">View, validate, and prioritize all collected requirements</p>
+                </div>
+                
+                <div class="filter-controls">
+                    <select id="filterCategory">
+                        <option value="all">All Categories</option>
+                        <option value="functional">Functional</option>
+                        <option value="non-functional">Non-Functional</option>
+                        <option value="security">Security</option>
+                        <option value="usability">Usability</option>
+                        <option value="performance">Performance</option>
+                    </select>
+                    <select id="filterPriority">
+                        <option value="all">All Priorities</option>
+                        <option value="high">High</option>
+                        <option value="medium">Medium</option>
+                        <option value="low">Low</option>
+                    </select>
+                    <select id="filterStatus">
+                        <option value="all">All Status</option>
+                        <option value="pending">Pending</option>
+                        <option value="validated">Validated</option>
+                        <option value="rejected">Rejected</option>
+                    </select>
+                </div>
+
+                <div id="requirementsList" class="requirements-grid"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Virtual Health Consultation App - Requirement Analysis Tool</p>
+        </div>
+    </footer>
+
+    <script src="shared.js"></script>
+    <script src="requirements.js"></script>
+</body>
+</html>
+

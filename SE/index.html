@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Virtual Health Consultation App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">🏥 Virtual Health Consultation App</h1>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link active">🏠 Home</a></li>
+                    <li><a href="questionnaire.html" class="nav-link">📋 Questionnaire</a></li>
+                    <li><a href="use-cases.html" class="nav-link">💡 Use Cases</a></li>
+                    <li><a href="requirements.html" class="nav-link">📝 Requirements</a></li>
+                    <li><a href="conflicts.html" class="nav-link">⚠️ Conflicts</a></li>
+                    <li><a href="change-management.html" class="nav-link">🔄 Change Management</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">Requirement Analysis Tool</h1>
+                <p class="hero-subtitle">Comprehensive requirement engineering for Virtual Health Consultation App</p>
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <div class="stat-number" id="totalRequirements">0</div>
+                        <div class="stat-label">Total Requirements</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="totalUseCases">0</div>
+                        <div class="stat-label">Use Cases</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="validatedReqs">0</div>
+                        <div class="stat-label">Validated</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="pendingReqs">0</div>
+                        <div class="stat-label">Pending</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-section">
+            <div class="container">
+                <h2 class="section-title">Requirement Engineering Features</h2>
+                <div class="features-grid">
+                    <div class="feature-card" onclick="window.location.href='questionnaire.html'">
+                        <div class="feature-icon">📋</div>
+                        <h3>Questionnaire</h3>
+                        <p>Structured requirement elicitation through questionnaires. Collect requirements from different stakeholders with priority and categorization.</p>
+                        <div class="feature-link">Go to Questionnaire →</div>
+                    </div>
+
+                    <div class="feature-card" onclick="window.location.href='use-cases.html'">
+                        <div class="feature-icon">💡</div>
+                        <h3>Use Cases</h3>
+                        <p>Brainstorm and document use cases with actors, preconditions, main flows, and postconditions for comprehensive scenario analysis.</p>
+                        <div class="feature-link">Go to Use Cases →</div>
+                    </div>
+
+                    <div class="feature-card" onclick="window.location.href='requirements.html'">
+                        <div class="feature-icon">📝</div>
+                        <h3>Requirements Management</h3>
+                        <p>View, validate, prioritize, and manage all requirements. Filter by category, priority, and status for efficient requirement tracking.</p>
+                        <div class="feature-link">Go to Requirements →</div>
+                    </div>
+
+                    <div class="feature-card" onclick="window.location.href='conflicts.html'">
+                        <div class="feature-icon">⚠️</div>
+                        <h3>Conflict Detection</h3>
+                        <p>Automatically detect conflicting and ambiguous requirements. Identify issues and missing information for requirement quality assurance.</p>
+                        <div class="feature-link">Go to Conflicts →</div>
+                    </div>
+
+                    <div class="feature-card" onclick="window.location.href='change-management.html'">
+                        <div class="feature-icon">🔄</div>
+                        <h3>Change Management</h3>
+                        <p>Track requirement changes over time. Document change requests, reasons, impacts, and maintain a complete audit trail.</p>
+                        <div class="feature-link">Go to Change Management →</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Actions -->
+        <section class="quick-actions-section">
+            <div class="container">
+                <h2 class="section-title">Quick Actions</h2>
+                <div class="actions-grid">
+                    <a href="questionnaire.html" class="action-btn primary">
+                        <span class="action-icon">➕</span>
+                        <span class="action-text">Add New Requirement</span>
+                    </a>
+                    <a href="use-cases.html" class="action-btn secondary">
+                        <span class="action-icon">📝</span>
+                        <span class="action-text">Create Use Case</span>
+                    </a>
+                    <a href="requirements.html" class="action-btn accent">
+                        <span class="action-icon">🔍</span>
+                        <span class="action-text">View Requirements</span>
+                    </a>
+                    <a href="conflicts.html" class="action-btn warning">
+                        <span class="action-icon">🔎</span>
+                        <span class="action-text">Analyze Conflicts</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Virtual Health Consultation App - Requirement Analysis Tool</p>
+        </div>
+    </footer>
+
+    <script src="shared.js"></script>
+    <script>
+        // Update stats on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            updateHomeStats();
+        });
+
+        function updateHomeStats() {
+            const requirements = JSON.parse(localStorage.getItem('requirements') || '[]');
+            const useCases = JSON.parse(localStorage.getItem('useCases') || '[]');
+            
+            document.getElementById('totalRequirements').textContent = requirements.length;
+            document.getElementById('totalUseCases').textContent = useCases.length;
+            document.getElementById('validatedReqs').textContent = requirements.filter(r => r.status === 'validated').length;
+            document.getElementById('pendingReqs').textContent = requirements.filter(r => r.status === 'pending').length;
+        }
+    </script>
+</body>
+</html>

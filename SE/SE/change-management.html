@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Management - Virtual Health Consultation App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">🏥 Virtual Health Consultation App</h1>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">🏠 Home</a></li>
+                    <li><a href="questionnaire.html" class="nav-link">📋 Questionnaire</a></li>
+                    <li><a href="use-cases.html" class="nav-link">💡 Use Cases</a></li>
+                    <li><a href="requirements.html" class="nav-link">📝 Requirements</a></li>
+                    <li><a href="conflicts.html" class="nav-link">⚠️ Conflicts</a></li>
+                    <li><a href="change-management.html" class="nav-link active">🔄 Change Management</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="page-header">
+                    <h2>🔄 Requirement Change Management</h2>
+                    <p class="section-description">Track and manage requirement changes over time</p>
+                </div>
+                
+                <div class="form-container">
+                    <form id="changeRequestForm" class="change-form">
+                        <div class="form-group">
+                            <label for="reqId">Requirement ID:</label>
+                            <select id="reqId" required>
+                                <option value="">Select requirement</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="changeType">Change Type:</label>
+                            <select id="changeType" required>
+                                <option value="">Select change type</option>
+                                <option value="add">Add New Requirement</option>
+                                <option value="modify">Modify Existing</option>
+                                <option value="delete">Delete Requirement</option>
+                                <option value="prioritize">Change Priority</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="changeReason">Reason for Change:</label>
+                            <textarea id="changeReason" rows="3" placeholder="Explain why this change is needed..." required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="changeImpact">Impact Analysis:</label>
+                            <textarea id="changeImpact" rows="3" placeholder="Describe the impact of this change..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="changeRequestedBy">Requested By:</label>
+                            <input type="text" id="changeRequestedBy" placeholder="Stakeholder name" required>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Submit Change Request</button>
+                    </form>
+                </div>
+
+                <div id="changeHistory" class="change-history-container">
+                    <h3>Change History</h3>
+                    <div id="changeHistoryList" class="change-history-list"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Virtual Health Consultation App - Requirement Analysis Tool</p>
+        </div>
+    </footer>
+
+    <script src="shared.js"></script>
+    <script src="change-management.js"></script>
+</body>
+</html>
+

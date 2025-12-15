@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Use Cases - Virtual Health Consultation App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">🏥 Virtual Health Consultation App</h1>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">🏠 Home</a></li>
+                    <li><a href="questionnaire.html" class="nav-link">📋 Questionnaire</a></li>
+                    <li><a href="use-cases.html" class="nav-link active">💡 Use Cases</a></li>
+                    <li><a href="requirements.html" class="nav-link">📝 Requirements</a></li>
+                    <li><a href="conflicts.html" class="nav-link">⚠️ Conflicts</a></li>
+                    <li><a href="change-management.html" class="nav-link">🔄 Change Management</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="page-header">
+                    <h2>💡 Use Case Brainstorming</h2>
+                    <p class="section-description">Identify and document use cases for the Virtual Health Consultation App</p>
+                </div>
+                
+                <div class="form-container">
+                    <form id="useCaseForm" class="use-case-form">
+                        <div class="form-group">
+                            <label for="useCaseTitle">Use Case Title:</label>
+                            <input type="text" id="useCaseTitle" placeholder="e.g., Schedule Video Consultation" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="actor">Primary Actor:</label>
+                            <input type="text" id="actor" placeholder="e.g., Patient, Doctor" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="preconditions">Preconditions:</label>
+                            <textarea id="preconditions" rows="2" placeholder="What must be true before this use case starts?"></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mainFlow">Main Flow (Steps):</label>
+                            <textarea id="mainFlow" rows="5" placeholder="Step 1: ...&#10;Step 2: ...&#10;Step 3: ..." required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="postconditions">Postconditions:</label>
+                            <textarea id="postconditions" rows="2" placeholder="What is the state after this use case completes?"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Add Use Case</button>
+                    </form>
+                </div>
+
+                <div id="useCasesList" class="use-cases-container"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Virtual Health Consultation App - Requirement Analysis Tool</p>
+        </div>
+    </footer>
+
+    <script src="shared.js"></script>
+    <script src="use-cases.js"></script>
+</body>
+</html>
+
